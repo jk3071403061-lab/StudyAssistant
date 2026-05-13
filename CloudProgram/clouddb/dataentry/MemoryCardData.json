@@ -1,0 +1,56 @@
+{
+  "cloudDBZoneName": "default",
+  "objectTypeName": "MemoryCard",
+  "objects": [
+        {
+          "id": "card-001",
+          "question": "什么是HarmonyOS？",
+          "answer": "HarmonyOS是华为开发的面向万物互联时代的智能终端操作系统，提供了统一的开发框架和生态系统。",
+          "imageUri": "",
+          "reviewStatus": 0,
+          "createdAt": 1704067200000,
+          "updatedAt": 1704067200000,
+          "lastReviewedAt": 0
+        },
+        {
+          "id": "card-002",
+          "question": "ArkTS是什么？",
+          "answer": "ArkTS是HarmonyOS优选的主力应用开发语言，它在TypeScript的基础上，扩展了声明式UI、状态管理等能力。",
+          "imageUri": "",
+          "reviewStatus": 0,
+          "createdAt": 1704153600000,
+          "updatedAt": 1704153600000,
+          "lastReviewedAt": 0
+        },
+        {
+          "id": "card-003",
+          "question": "什么是端云一体化开发？",
+          "answer": "端云一体化开发是指在DevEco Studio中同时完成HarmonyOS应用的端侧与云侧开发，实现端云协同。",
+          "imageUri": "",
+          "reviewStatus": 1,
+          "createdAt": 1704240000000,
+          "updatedAt": 1704326400000,
+          "lastReviewedAt": 1704326400000
+        },
+        {
+          "id": "card-004",
+          "question": "云数据库的主要优势是什么？",
+          "answer": "云数据库提供了数据同步、多端共享、自动备份等功能，开发者无需搭建服务器，即可实现数据的云端存储和管理。",
+          "imageUri": "",
+          "reviewStatus": 0,
+          "createdAt": 1704326400000,
+          "updatedAt": 1704326400000,
+          "lastReviewedAt": 0
+        },
+        {
+          "id": "card-005",
+          "question": "@ObservedV2装饰器的作用是什么？",
+          "answer": "@ObservedV2装饰器用于标记一个类为可观察类，配合@Trace装饰器可以实现状态管理V2的响应式数据更新。",
+          "imageUri": "",
+          "reviewStatus": 0,
+          "createdAt": 1704412800000,
+          "updatedAt": 1704412800000,
+          "lastReviewedAt": 0
+        }
+      ]
+}

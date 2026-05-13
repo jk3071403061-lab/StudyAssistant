@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/CardListPage",
+    "pages/CardDetailPage",
+    "pages/CardCreatePage",
+    "pages/CardEditPage",
+    "pages/HomePage",
+    "modules/ai-tutor/AITutorPage",
+    "pages/QuickReviewPage"
+  ]
+}

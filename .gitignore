@@ -1,0 +1,48 @@
+# DevEco / HarmonyOS generated files
+**/.hvigor/
+**/build/
+**/oh_modules/
+**/.preview/
+**/.cxx/
+**/.test/
+
+# Node dependencies and logs
+**/node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE and local machine state
+**/.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local DevEco configuration
+Application/local.properties
+
+# Signing materials and local signing profile
+Application/build-profile.json5
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cer
+*.pem
+*.key
+*.p7b
+
+# Huawei AG Connect / cloud credentials
+Application/AppScope/resources/rawfile/agconnect-services.json
+CloudProgram/cloud-config.json
+
+# Packaged artifacts
+*.hap
+*.hsp
+*.har
+*.app
+*.apks
+*.aab

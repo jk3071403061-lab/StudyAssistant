@@ -1,0 +1,103 @@
+{
+  "objectTypeName": "MemoryCard",
+  "fields": [
+    {
+      "fieldName": "id",
+      "fieldType": "String",
+      "notNull": true,
+      "belongPrimaryKey": true
+    },
+    {
+      "fieldName": "question",
+      "fieldType": "String",
+      "notNull": false
+    },
+    {
+      "fieldName": "answer",
+      "fieldType": "Text",
+      "notNull": false
+    },
+    {
+      "fieldName": "imageUri",
+      "fieldType": "String",
+      "notNull": false,
+      "defaultValue": ""
+    },
+    {
+      "fieldName": "reviewStatus",
+      "fieldType": "Integer",
+      "notNull": true,
+      "defaultValue": 0
+    },
+    {
+      "fieldName": "createdAt",
+      "fieldType": "Long",
+      "notNull": true,
+      "defaultValue": 0
+    },
+    {
+      "fieldName": "updatedAt",
+      "fieldType": "Long",
+      "notNull": true,
+      "defaultValue": 0
+    },
+    {
+      "fieldName": "lastReviewedAt",
+      "fieldType": "Long",
+      "notNull": true,
+      "defaultValue": 0
+    }
+  ],
+  "indexes": [
+    {
+      "indexName": "id_index",
+      "indexList": [
+        {
+          "fieldName": "id",
+          "sortType": "ASC"
+        }
+      ]
+    },
+    {
+      "indexName": "createdAt_index",
+      "indexList": [
+        {
+          "fieldName": "createdAt",
+          "sortType": "DESC"
+        }
+      ]
+    }
+  ],
+  "permissions": [
+    {
+      "role": "World",
+      "rights": [
+        "Read"
+      ]
+    },
+    {
+      "role": "Authenticated",
+      "rights": [
+        "Read",
+        "Upsert",
+        "Delete"
+      ]
+    },
+    {
+      "role": "Creator",
+      "rights": [
+        "Read",
+        "Upsert",
+        "Delete"
+      ]
+    },
+    {
+      "role": "Administrator",
+      "rights": [
+        "Read",
+        "Upsert",
+        "Delete"
+      ]
+    }
+  ]
+}
